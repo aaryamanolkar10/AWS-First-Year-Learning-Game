@@ -1,0 +1,1 @@
+﻿try{const records=JSON.parse(localStorage.getItem("awsQuizStageResults")||"{}");document.querySelectorAll(".stage-score[data-stage]").forEach(el=>{const item=records[el.dataset.stage];if(!item)return;el.textContent=(item.passed?"Passed · ":"Best · ")+item.score+"/5";el.classList.toggle("complete",!!item.passed)})}catch(e){}

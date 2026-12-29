@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100d1c;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.topbar {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #302442;
+    background: #171225;
+}
+
+.back-link {
+    color: #b9a5d9;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.brand {
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    color: #a855f7;
+}
+
+.stage-label {
+    color: #b58aff;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    margin-bottom: 35px;
+}
+
+.stage-tag {
+    color: #c084fc;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.intro h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.intro h1 span {
+    color: #b46aff;
+}
+
+.intro p {
+    color: #a99dbd;
+    font-size: 15px;
+}
+
+.stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 30px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.stat strong {
+    font-size: 23px;
+    color: #d6b8ff;
+}
+
+.stat small {
+    color: #9387a8;
+}
+
+.quiz-card, .result-card {
+    background: #1b162b;
+    border: 1px solid #38294f;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 15px 50px #00000035;
+}
+
+.quiz-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #b9a5d9;
+}
+
+#questionType {
+    color: #c084fc;
+}
+
+.progress-track {
+    height: 6px;
+    background: #352a47;
+    border-radius: 10px;
+    margin: 20px 0 30px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 20%;
+    height: 100%;
+    background: linear-gradient(90deg, #9333ea, #c084fc);
+    transition: width 0.3s ease;
+}
+
+#questionText {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.instruction {
+    color: #a99dbd;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.option {
+    width: 100%;
+    text-align: left;
+    padding: 17px;
+    margin-bottom: 12px;
+    border: 1px solid #403253;
+    border-radius: 11px;
+    background: #251e37;
+    color: #e9e0f5;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.option:hover {
+    border-color: #a855f7;
+    background: #302345;
+}
+
+.option.selected {
+    border-color: #b46aff;
+    background: #49276b;
+    box-shadow: 0 0 12px #9333ea30;
+}
+
+.quiz-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    gap: 12px;
+}
+
+.primary-btn, .secondary-btn {
+    padding: 12px 22px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 13px;
+    text-decoration: none;
+    border: none;
+    text-align: center;
+}
+
+.primary-btn {
+    background: linear-gradient(120deg, #9333ea, #a855f7);
+    color: white;
+}
+
+.primary-btn:hover {
+    filter: brightness(1.15);
+}
+
+.secondary-btn {
+    background: #30263e;
+    color: #d4c4e8;
+    border: 1px solid #49385c;
+}
+
+button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.result-card {
+    text-align: center;
+    padding: 45px 30px;
+}
+
+.result-icon {
+    font-size: 45px;
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+.result-card h2 {
+    margin-bottom: 12px;
+}
+
+.result-card p {
+    color: #b2a5c5;
+}
+
+.score {
+    margin: 30px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.score strong {
+    font-size: 42px;
+    color: #c084fc;
+}
+
+.score span {
+    color: #a99dbd;
+}
+
+.result-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #716681;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    .topbar {
+        padding: 0 15px;
+    }
+
+    .brand {
+        font-size: 14px;
+    }
+
+    .stage-label {
+        display: none;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .stats {
+        gap: 25px;
+    }
+
+    .quiz-card {
+        padding: 20px;
+    }
+
+    #questionText {
+        font-size: 18px;
+    }
+}
